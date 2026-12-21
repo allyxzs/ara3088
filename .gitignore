@@ -1,0 +1,19 @@
+# ARA 3088 · Myth Chronicler · Prophecies — local-first project
+# Dependencies (none required at runtime; tests use plain Node)
+node_modules/
+# Logs and test output
+*.log
+npm-debug.log*
+coverage/
+# Local chronicle exports — private myths/prophecies stay out of git
+*.local.json
+exports/
+chronicle-backup*.json
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Build / Pages artifacts
+_site/
+dist/
